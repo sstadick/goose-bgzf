@@ -6,6 +6,8 @@ Framing, buffering and virtual offsets are Goose; reusable
 [goose-deflate](https://github.com/sstadick/goose-deflate) handles compress and
 validate each block with libdeflate. No htslib dependency.
 
+**[Usage guide](https://sstadick.github.io/gooseverse/goose-bgzf/) · [API reference](https://sstadick.github.io/gooseverse/goose-bgzf/api/)**
+
 ```goose
 import std;
 import os;
