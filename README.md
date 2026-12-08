@@ -67,7 +67,7 @@ See the generated [API](API.md) and [benchmarks](bench/README.md).
 ## Build and verify
 
 Requires Goose with package C sidecars, Clang, CMake 3.20+, Python 3.9+,
-and Git. CI pins Goose `1838de45b8823cac6c3e02a431f0134012212d39`
+and Git. CI pins Goose `052dc6ff8d749decc0346ee1bb73dc2772385115`
 and goose-doc `bb399143866c0c42268f23c8dfda7a447173f93d`.
 Root programs must declare the transitive imports shown above.
 
